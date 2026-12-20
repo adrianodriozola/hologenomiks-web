@@ -609,3 +609,20 @@ html{scroll-padding-top:8rem}
 .mc-precio s,.datos dd s{color:var(--pizarra-300)}
 .mc-precio strong{font-size:1.1em;color:var(--pizarra-500)}
 .dto{display:inline-block;font:var(--etiqueta);letter-spacing:.04em;background:var(--mar-100);color:var(--mar-900);border-radius:var(--radio-1);padding:2px 7px;margin-left:4px;vertical-align:middle}
+/* Iconos y esquema del itinerario (2026-12-21) */
+.uso .icono,.modal .icono{width:40px;height:40px;color:var(--pizarra-500);display:block}
+.uso .icono{margin-bottom:var(--espacio-3)}
+.modal{list-style:none;padding:0;margin:0 0 var(--espacio-4);display:grid;grid-template-columns:repeat(auto-fit,minmax(112px,1fr));gap:var(--espacio-4)}
+.modal li{display:grid;gap:var(--espacio-2);align-content:start;margin:0;font:600 14px/19px var(--font-texto);color:var(--pizarra-500)}
+.itinerario{list-style:none;padding:0;margin:0 0 var(--espacio-8);display:flex;align-items:stretch}
+.itinerario>li{margin:0}
+.it-nodo{flex:1 1 0;min-width:0;display:grid;gap:2px;align-content:start;background:var(--superficie);border:1px solid var(--linea);border-top:3px solid var(--pizarra-500);border-radius:var(--radio-2);padding:var(--espacio-4)}
+.it-nodo .codigo{font:600 13px/18px var(--font-datos);color:var(--pizarra-300);letter-spacing:.04em}
+.it-nodo strong{font:600 19px/25px var(--font-titulos);color:var(--pizarra-500)}
+.it-nodo .pequeno{color:var(--texto-secundario)}
+.it-nodo--prev{background:transparent;border:1px dashed var(--pizarra-300);border-top:3px dashed var(--pizarra-300)}
+.it-flecha{flex:none;width:56px;display:grid;place-items:center;color:var(--pizarra-500)}
+.it-flecha svg{width:36px;height:18px}
+.it-flecha--prev{color:var(--pizarra-300)}
+.it-flecha--prev svg path{stroke-dasharray:5 4}
+@media (max-width:700px){.itinerario{flex-direction:column}.it-flecha{width:auto;height:40px}.it-flecha svg{transform:rotate(90deg)}}

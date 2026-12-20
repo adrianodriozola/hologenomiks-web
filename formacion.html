@@ -24,7 +24,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/css/fonts.css">
 <link rel="stylesheet" href="assets/css/hologenomics-costa.css">
-<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/site.css?v=20261221">
 </head>
 <body>
 <a class="salto" href="#contenido">Saltar al contenido</a>
@@ -74,13 +74,20 @@
         <h2 id="t-itinerario">Itinerario</h2>
         <p>Las dos microcredenciales forman un recorrido progresivo: MC01 asienta los fundamentos y su interpretación; MC02 se centra en la aplicación profesional y en la investigación aplicada.</p>
       </div>
+      <ol class="itinerario" aria-label="Esquema del itinerario: MC01, MC02 y título de Experto o Experta de Universidad en previsión">
+        <li class="it-nodo"><span class="codigo">MC01</span><strong>Fundamentos</strong><span class="pequeno">6 ECTS</span></li>
+        <li class="it-flecha" aria-hidden="true"><svg viewBox="0 0 48 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 12h40M34 4l8 8-8 8"/></svg></li>
+        <li class="it-nodo"><span class="codigo">MC02</span><strong>Aplicación</strong><span class="pequeno">6 ECTS</span></li>
+        <li class="it-flecha it-flecha--prev" aria-hidden="true"><svg viewBox="0 0 48 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 12h40M34 4l8 8-8 8"/></svg></li>
+        <li class="it-nodo it-nodo--prev"><span class="codigo">Previsión</span><strong>Título de Experto o Experta de Universidad</strong><span class="pequeno">En previsión · no aprobado todavía</span></li>
+      </ol>
       <div class="fichas fichas-3">
         <a class="mc" href="#mc02">
           <span class="codigo">MC02</span>
           <h3>Interpretación aplicada de análisis genómicos y de microbioma</h3>
           <span class="estado preventa">Prematrícula abierta</span>
           <p class="pequeno">Del 10 de marzo al 15 de junio de 2027<br>6 ECTS · virtual en diferido<br><span class="mc-precio"><s>583 €</s> <strong>495 €</strong> <span class="dto">−15 %</span><br>más 4 € de seguro</span></p>
-          <p class="mc-enfoque"><strong>Aplicación.</strong> Herramientas cuantitativas, método de interpretación, farmacogenómica, deporte aplicado, salud emocional y talleres con informes completos.</p>
+          <p class="mc-enfoque"><strong>Aplicación.</strong> Herramientas cuantitativas, método de interpretación, farmacogenómica, deporte, emociones y salud mental, talleres de informes y casos integrados.</p>
         </a>
         <a class="mc" href="#mc01">
           <span class="codigo">MC01 · Próxima edición</span>
@@ -97,7 +104,7 @@
           <p class="mc-enfoque">Edición con la matrícula cerrada. La siguiente empieza en septiembre de 2027.</p>
         </a>
       </div>
-      <p class="nota" style="margin-top:1.5rem">MC01 y MC02 están concebidas como módulos apilables. Está previsto solicitar su reconocimiento como título de Experto o Experta de Universidad de la EHU. Es una previsión: el título no está aprobado todavía.</p>
+      <p class="nota" style="margin-top:1.5rem">MC01 y MC02 están concebidas como módulos acumulables. Está previsto solicitar su reconocimiento como título de Experto o Experta de Universidad de la EHU. Es una previsión: el título no está aprobado todavía.</p>
     </div>
   </section>
 
@@ -118,6 +125,7 @@
             <dt>Dirección</dt><dd>Dr. Adrian Odriozola Martínez</dd>
             <dt>Profesorado</dt><dd>Dr. Adrian Odriozola Martínez y Dra. Adriana González Benito</dd>
           </dl>
+          <ul class="modal"><li><svg class="icono" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="6" y="9" width="36" height="24"/><path d="M21 16l9 5-9 5z" fill="currentColor"/><path d="M16 40h16"/></svg><span>Clases grabadas</span></li><li><svg class="icono" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="24" cy="24" r="17"/><path d="M24 13v11l8 5"/></svg><span>A su propio ritmo</span></li><li><svg class="icono" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9h36v23H23l-9 8v-8H6z"/><path d="M15 20h18M15 26h11"/></svg><span>Tutorías en directo</span></li><li><svg class="icono" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="9" y="7" width="30" height="34"/><path d="M16 25l6 6 11-12"/></svg><span>Evaluación en línea por tema</span></li></ul>
           <p><strong>Modalidad:</strong> formación virtual en diferido. Las clases teóricas están grabadas y disponibles desde el primer día, de manera que cada persona avanza a su propio ritmo dentro del periodo del curso. Se complementa con tutorías en directo y una sesión magistral de cierre, también en directo. Al final de cada tema hay una prueba de evaluación en línea.</p>
           <div class="botones"><a class="boton" href="#prematricula">Prematrícula</a></div>
           <div class="proxima" id="mc01-actual">
@@ -142,15 +150,15 @@
       </div>
       <h3 style="margin-top:2rem">Programa</h3>
       <ol class="programa">
-        <li><h4>Introducción, fundamentos y ética</h4><p>Genómica y microbioma; holobionte y exposoma; penetrancia, odds ratio y riesgo absoluto; ética de los datos genómicos (consentimiento, derecho a no saber, tests directos al consumidor). Práctica: ficha de una variante en Ensembl y lectura de un artículo.</p></li>
+        <li><h4>Introducción, fundamentos y ética</h4><p>Genómica y microbioma; holobionte y exposoma; penetrancia, razón de probabilidades (<i>odds ratio</i>) y riesgo absoluto; ética de los datos genómicos (consentimiento, derecho a no saber y pruebas genéticas de venta directa al consumidor). Práctica: ficha de una variante en Ensembl y lectura de un artículo.</p></li>
         <li><h4>Evidencia y bases moleculares</h4><p>Por qué importan la genómica y el microbioma (farmacogenética, oncología, enfermedades raras); niveles de evidencia, sesgos, aleatorización mendeliana y búsqueda bibliográfica; del ADN al fenotipo (replicación, mutación, transcripción, traducción y regulación). Prácticas: variantes en ClinVar, gnomAD y ClinGen; caso de verificación del sexo y herencia ligada al X.</p></li>
-        <li><h4>Técnicas y bioinformática</h4><p>Arrays, paneles, exoma, genoma y lectura larga; muestras, extracción, 16S, shotgun y controles de calidad; del FASTQ al VCF; diversidad, abundancia diferencial y composicionalidad. Prácticas: GWAS Catalog; puntuaciones poligénicas (PGS Catalog) y su portabilidad entre poblaciones.</p></li>
+        <li><h4>Técnicas y bioinformática</h4><p>Micromatrices (<i>arrays</i>), paneles, exoma, genoma y secuenciación de lectura larga; muestras, extracción, 16S, metagenómica <i>shotgun</i> y controles de calidad; del FASTQ al VCF; diversidad, abundancia diferencial y carácter composicional de los datos. Prácticas: GWAS Catalog; puntuaciones poligénicas (PGS Catalog) y su transferibilidad entre poblaciones.</p></li>
         <li><h4>Evolución y aparato digestivo</h4><p>Evolución genética humana y evolución del microbioma; aparato digestivo; barrera y permeabilidad intestinal.</p></li>
-        <li><h4>Nutrición y deporte</h4><p>Dieta y microbioma, ácidos grasos de cadena corta, prebióticos y probióticos; nutrigenética; genética y entrenabilidad; microbiota del deportista y síntomas gastrointestinales del ejercicio.</p></li>
+        <li><h4>Nutrición y deporte</h4><p>Dieta y microbioma, ácidos grasos de cadena corta, prebióticos y probióticos; nutrigenética; genética y respuesta al entrenamiento; microbiota del deportista y síntomas gastrointestinales del ejercicio.</p></li>
         <li><h4>Ritmos circadianos y sueño</h4><p>Genética circadiana y del cronotipo; crononutrición; genética del sueño; reloj, microbiota y sueño.</p></li>
       </ol>
-      <p style="margin-top:1rem"><strong>Proyecto.</strong> A lo largo del curso, cada estudiante trabaja un caso simulado con un informe genético y uno de microbioma, lo convierte en recomendaciones graduadas por evidencia y lo presenta en directo al final.</p>
-      <p><strong>Evaluación.</strong> Tests en eGela (40 %) y proyecto (60 %); sin examen final. Las clases están grabadas en eGela y se siguen al propio ritmo; tutorías y proyecto, en directo y quedan grabados para poder estudiar en diferido.</p>
+      <p style="margin-top:1rem"><strong>Proyecto.</strong> A lo largo del curso, cada estudiante trabaja un caso simulado con un informe genético y uno de microbioma, lo convierte en recomendaciones con su grado de evidencia y lo presenta en directo al final.</p>
+      <p><strong>Evaluación.</strong> Cuestionarios en eGela (40 %) y proyecto (60 %); sin examen final. Las clases están grabadas en eGela y se siguen al propio ritmo; las tutorías y la presentación del proyecto se hacen en directo y quedan grabadas.</p>
       <div class="botones"><a class="boton boton--secundario" href="assets/docs/Programa_MC01.pdf">Descargar el programa (PDF)</a></div>
     </div>
   </section>
@@ -176,29 +184,30 @@
             <dt>Dirección</dt><dd>Dr. Adrian Odriozola Martínez</dd>
             <dt>Profesorado</dt><dd>Dr. Adrian Odriozola Martínez y Dra. Adriana González Benito</dd>
           </dl>
+          <ul class="modal"><li><svg class="icono" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="6" y="9" width="36" height="24"/><path d="M21 16l9 5-9 5z" fill="currentColor"/><path d="M16 40h16"/></svg><span>Clases grabadas</span></li><li><svg class="icono" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="24" cy="24" r="17"/><path d="M24 13v11l8 5"/></svg><span>A su propio ritmo</span></li><li><svg class="icono" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9h36v23H23l-9 8v-8H6z"/><path d="M15 20h18M15 26h11"/></svg><span>Tutorías en directo</span></li><li><svg class="icono" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="9" y="7" width="30" height="34"/><path d="M16 25l6 6 11-12"/></svg><span>Evaluación en línea por tema</span></li></ul>
           <p><strong>Modalidad:</strong> formación virtual en diferido. Las clases teóricas están grabadas y disponibles desde el primer día, de manera que cada persona avanza a su propio ritmo dentro del periodo del curso. Se complementa con tutorías en directo y una sesión magistral de cierre, también en directo. Al final de cada tema hay una prueba de evaluación en línea.</p>
           <div class="botones"><a class="boton" href="#prematricula">Prematrícula</a></div>
         </div>
         <div>
-          <p>Segunda microcredencial del itinerario. Está dedicada a la interpretación de análisis genómicos y de microbioma y a la formulación de recomendaciones fundamentadas. Parte de las herramientas cuantitativas que hay detrás de cualquier informe y aplica un método sistemático de lectura, desde el hallazgo hasta la recomendación con su grado de evidencia.</p>
+          <p>Segunda microcredencial del itinerario. Está dedicada a la interpretación de análisis genómicos y de microbioma y a la formulación de recomendaciones fundamentadas. Parte de las herramientas cuantitativas que hay detrás de cualquier informe y aplica un método sistemático de lectura, desde el resultado hasta la recomendación, con su grado de evidencia.</p>
           <h3>Objetivos</h3>
           <ul>
             <li>Aplicar la heredabilidad, las puntuaciones poligénicas y la aleatorización mendeliana a la lectura crítica de análisis genómicos y de microbioma.</li>
-            <li>Interpretar informes genéticos, farmacogenómicos y de microbioma con un método sistemático que distinga los hallazgos con evidencia sólida de los que carecen de ella.</li>
+            <li>Interpretar informes genéticos, farmacogenómicos y de microbioma con un método sistemático que distinga los resultados con evidencia sólida de los que carecen de ella.</li>
             <li>Formular recomendaciones en nutrición, actividad física y hábitos de vida proporcionadas al grado de evidencia, e identificar los supuestos que requieren derivación a otro profesional.</li>
           </ul>
         </div>
       </div>
       <h3 style="margin-top:2rem">Programa</h3>
       <ol class="programa">
-        <li><h4>Punto de partida y herramientas cuantitativas</h4><p>Puesta al día de los fundamentos de MC01: lectura de una variante, aleatorización mendeliana, lectura de datos de microbioma, puntuaciones y grados de evidencia, y nutrigenética. Heredabilidad: qué significa la cifra; puntuaciones poligénicas en los informes; cómo leer una afirmación causal con aleatorización mendeliana; genes, ambiente y lectura integrada.</p></li>
-        <li><h4>Método de interpretación</h4><p>Un método y un informe genérico; hallazgos genéticos: evidencia y accionabilidad; hallazgos de microbioma: medidas y puntuaciones; del hallazgo a la decisión. Práctica: dos informes resueltos de principio a fin.</p></li>
-        <li><h4>Genoma del hospedador, microbioma y fármacos</h4><p>Cómo se relacionan los genes del hospedador con sus microorganismos; lactasa y <i>Bifidobacterium</i>; genes inmunitarios y de grupo sanguíneo; genoma, microbioma y dieta; farmacomicrobiómica. Farmacogenómica: por qué la misma dosis no actúa igual, del genotipo al fenotipo, quién produce la evidencia, cómo se lee un informe y cuáles son sus límites; nuestro papel: informar y derivar.</p></li>
-        <li><h4>Deporte aplicado y dopaje genético</h4><p>Lectura del informe de microbioma de una persona deportista; qué muestran los ensayos en personas; entrenamiento del intestino y síntomas gastrointestinales en resistencia; dieta del deportista y microbiota; límites, lenguaje y derivación. Dopaje genético: vectores, edición genómica, dianas de rendimiento, riesgos, detección clásica, pasaporte biológico y multiómica, marco legal y ética.</p></li>
-        <li><h4>Emociones y eje intestino-cerebro</h4><p>Heredabilidad de los rasgos emocionales; de los genes candidatos a los estudios de genoma completo; genes y ambiente; epigenética del estrés, con cautela. Microbioma y estado de ánimo: de los ratones a las personas, psicobióticos cepa a cepa, dieta y estado de ánimo en los ensayos, lectura de un informe de microbioma. Informes, lenguaje y derivación.</p></li>
-        <li><h4>Talleres con informes</h4><p>Informe genético de salud (rasgos digestivos e inmunitarios, cardiometabólicos, sistémicos, sensoriales y de conducta), de nutrición (dieta, nutrientes y afirmaciones sobre suplementos), de bioquímica clínica (colesterol elevado monogénico o poligénico, Lp(a) y PCSK9, hierro y hormonas) y de deporte (rendimiento, entrenamiento, lesión, recuperación y seguridad). Informe de microbioma de salud (salud intestinal e intolerancias, inflamación y enfermedad crónica, metabolismo y vitaminas) y de aplicaciones (probióticos y alimentos fermentados, estado de ánimo y neurotransmisores, deporte y comparación de dietas). Casos integrados: dos informes, una persona.</p></li>
+        <li><h4>Punto de partida y herramientas cuantitativas</h4><p><strong>Actualización de fundamentos.</strong> Lectura de una variante: origen germinal o somático, penetrancia y expresividad, clasificación ACMG/AMP y nomenclatura. Aleatorización mendeliana. Datos de microbioma: técnicas, taxonomía y efectos de lote. Puntuaciones de microbioma y grados de evidencia. Nutrigenética, normativa europea y desajuste evolutivo. <strong>Herramientas cuantitativas.</strong> Heredabilidad: qué expresa una cifra poblacional y qué no. Puntuaciones poligénicas: percentil, riesgo absoluto y calibración. Aleatorización mendeliana: cómo valorar una afirmación causal y sus límites. Interacción entre genes y ambiente.</p></li>
+        <li><h4>Método de interpretación</h4><p>Un método de lectura en siete pasos y un formato genérico de informe. Resultados genéticos: tipo de resultado, evidencia, posibilidad de actuación y ascendencia. Resultados de microbioma: medidas con respaldo publicado y puntuaciones de uso habitual. Del resultado a la decisión: grado de evidencia, derivación y comunicación. Dos informes resueltos paso a paso, uno genético y otro de microbioma.</p></li>
+        <li><h4>Genoma del hospedador, microbioma y fármacos</h4><p><strong>Genoma del hospedador y microbioma.</strong> Estudios de asociación entre genes del hospedador y microorganismos (mbQTL y consorcio MiBioGen). Lactasa y <i>Bifidobacterium</i>. Genes del sistema inmunitario y de los grupos sanguíneos (HLA, NOD2, VDR y ABO). Interacciones entre genoma, microbioma y dieta. Farmacomicrobiómica, en sus conceptos básicos. <strong>Farmacogenómica.</strong> Por qué una misma dosis no produce el mismo efecto en todas las personas. Del genotipo al fenotipo: alelos estrella y puntuación de actividad. Quién elabora las recomendaciones: CPIC, DPWG y ClinPGx. Lectura de un informe farmacogenético y sus límites. Nuestro papel: informar al profesional prescriptor y derivar.</p></li>
+        <li><h4>Deporte: microbioma y dopaje genético</h4><p><strong>Microbioma y deporte.</strong> Lectura del informe de microbioma de una persona deportista. Qué muestran los ensayos en personas: <i>Veillonella</i>, cepas probióticas y variables de resultado. Entrenamiento de la tolerancia digestiva y síntomas gastrointestinales en los deportes de resistencia. Dieta del deportista y microbiota. Límites, lenguaje prudente y criterios de derivación. <strong>Dopaje genético y su detección.</strong> Antecedentes y marco regulador. Transferencia génica: vectores víricos y no víricos. Edición genómica: CRISPR, edición de bases y <i>prime editing</i>. Dianas de rendimiento: oxigenación, hipertrofia, dolor y reparación. Riesgos y variabilidad individual. Detección clásica: cociente T/E y UGT2B17. Pasaporte biológico del deportista y multiómica. Marco legal y ético.</p></li>
+        <li><h4>Emociones y salud mental</h4><p><strong>Genética.</strong> Heredabilidad de los rasgos emocionales: qué aportan los estudios de gemelos. De los genes candidatos a los estudios de asociación del genoma completo. Genes y ambiente: interacción, correlación y resiliencia. Epigenética del estrés: modelos, tejidos y límites. Informes, lenguaje y derivación a los servicios de salud mental. <strong>Microbioma.</strong> De los modelos animales a los estudios en personas: qué permite afirmar cada tipo de estudio. Psicobióticos: la evidencia, cepa por cepa. Dieta y estado de ánimo: el ensayo SMILES y los posteriores. Lectura de un informe de microbioma con apartados sobre el estado de ánimo. Lenguaje no estigmatizante y derivación.</p></li>
+        <li><h4>Talleres de informes y casos integrados</h4><p><strong>Informes genéticos.</strong> Salud: rasgos digestivos e inmunitarios, cardiometabólicos, sistémicos, sensoriales y de conducta. Nutrición y suplementos: dieta, nutrientes y lectura crítica de las declaraciones sobre suplementos. Bioquímica clínica: hipercolesterolemia familiar o poligénica, Lp(a), PCSK9 y estatinas, hierro y hormonas. Deporte: rendimiento, entrenamiento, lesión, recuperación y seguridad. <strong>Informes de microbioma.</strong> Salud intestinal y general: qué mide un perfil 16S y qué reproducibilidad tiene, intolerancias, inflamación y enfermedad crónica, metabolismo y vitaminas. Aplicaciones: probióticos y alimentos fermentados, estado de ánimo y neurotransmisores, deporte y comparación de dietas. <strong>Casos integrados.</strong> Una persona y dos informes: leer, integrar, comunicar y derivar. Tres casos resueltos: lácteos y distensión abdominal, prevención de la diabetes, y trabajo nocturno y sueño.</p></li>
       </ol>
-      <p style="margin-top:1rem"><strong>Proyecto.</strong> Cada estudiante recibe el caso de una persona ficticia, con un informe genético y uno de microbioma. Lee los dos informes línea a línea, los integra, gradúa la evidencia de lo que va a transmitir y redacta una devolución prudente, con las derivaciones que correspondan. Lo presenta en directo en la sesión de cierre.</p>
+      <p style="margin-top:1rem"><strong>Proyecto.</strong> Cada estudiante recibe el caso de una persona ficticia, con un informe genético y otro de microbioma. Lee los dos informes línea a línea, los integra con lo que la persona refiere y con los valores medidos, asigna un grado de evidencia a cada mensaje, redacta la comunicación de resultados en lenguaje llano y decide las derivaciones. El trabajo es individual, se entrega por escrito y se presenta en directo en la sesión de cierre. No se aceptan pautas, dosis, productos, diagnósticos ni cambios de medicación.</p>
       <p><strong>Evaluación.</strong> Prueba de evaluación en línea al final de cada tema y proyecto; sin examen final.</p>
       <div class="botones"><a class="boton boton--secundario" href="assets/docs/Programa_MC02.pdf">Descargar el programa (PDF)</a></div>
     </div>
