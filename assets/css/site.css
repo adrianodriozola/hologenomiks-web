@@ -605,3 +605,7 @@ html{scroll-padding-top:8rem}
   #mc01 .datos,#mc02 .datos{grid-template-columns:1fr;gap:2px}
   #mc01 .datos dd,#mc02 .datos dd{margin-bottom:var(--espacio-2)}
 }
+/* Precio con descuento (2026-12-20) */
+.mc-precio s,.datos dd s{color:var(--pizarra-300)}
+.mc-precio strong{font-size:1.1em;color:var(--pizarra-500)}
+.dto{display:inline-block;font:var(--etiqueta);letter-spacing:.04em;background:var(--mar-100);color:var(--mar-900);border-radius:var(--radio-1);padding:2px 7px;margin-left:4px;vertical-align:middle}
