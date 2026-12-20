@@ -575,13 +575,10 @@ html{scroll-padding-top:8rem}
 .pg-leg{display:flex;gap:14px;font-size:.75rem;color:var(--texto-secundario);flex-wrap:wrap}
 .pg-leg span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}
 .pg-leg .a::before{background:var(--pizarra-500)} .pg-leg .b::before{background:var(--piedra-300)} .pg-leg .c::before{background:var(--ambar-500)}
-/* Ejemplos genéticos en escritorio: lactasa y cafeína en la primera fila; la poligénica ocupa la fila entera,
+/* Ejemplos genéticos en escritorio: desde el 2026-12-20 solo lactasa y poligénica, una junto a otra (sin la de cafeína).
    con el texto a la izquierda y la gráfica a la derecha (mismo HTML). Así no quedan huecos. */
 @media (min-width:860px){
-  .resultados:has(.pg-poli){grid-template-columns:1fr 1fr}
-  .resultados:has(.pg-poli)>.pg-poli{grid-column:1 / -1;display:grid;grid-template-columns:1fr 1fr;column-gap:var(--espacio-8);align-content:start}
-  .pg-poli>*{grid-column:1}
-  .pg-poli>svg{grid-column:2;grid-row:1 / span 7;align-self:center}
+  .resultados:has(.pg-poli){grid-template-columns:1fr 1fr;align-items:start}
 }
 
 /* Formulario «Solicitar más información» (servicios, 2026-11-06) */
@@ -597,3 +594,14 @@ html{scroll-padding-top:8rem}
 .form-info .botones{margin-top:var(--espacio-2)}
 .form-info p.pequeno{margin:0}
 @media (max-width:520px){.form-info{padding:var(--espacio-4)}}
+
+/* ---------- Formación 2026-12-20: tres fichas, estado «cerrada», próxima edición ---------- */
+.estado.cerrada{background:var(--pizarra-050);color:var(--pizarra-500)}
+@media (min-width:980px){.fichas.fichas-3{grid-template-columns:repeat(3,1fr)}}
+.proxima{margin-top:var(--espacio-8);padding:var(--espacio-6);background:var(--superficie);border:1px solid var(--linea);border-radius:var(--radio-2)}
+.proxima h3{margin-top:0}
+.proxima .datos{padding:0;margin-bottom:var(--espacio-4)}
+@media (max-width:560px){
+  #mc01 .datos,#mc02 .datos{grid-template-columns:1fr;gap:2px}
+  #mc01 .datos dd,#mc02 .datos dd{margin-bottom:var(--espacio-2)}
+}

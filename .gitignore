@@ -20,3 +20,9 @@ __pycache__/
 *.url
 *.lnk
 .~lock.*
+# Documentos de trabajo de la reestructuración de microcredenciales (2026-12-20)
+RUTAS_WEB.md
+INVENTARIO_WEB.md
+PREGUNTAS_WEB.md
+REVISION_WEB.md
+SIGUIENTE.md
