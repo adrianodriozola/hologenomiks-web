@@ -626,3 +626,14 @@ html{scroll-padding-top:8rem}
 .it-flecha--prev{color:var(--pizarra-300)}
 .it-flecha--prev svg path{stroke-dasharray:5 4}
 @media (max-width:700px){.itinerario{flex-direction:column}.it-flecha{width:auto;height:40px}.it-flecha svg{transform:rotate(90deg)}}
+/* Suma del título de Experto y aviso de prematrícula (2026-12-21) */
+.it-op{flex:none;width:44px;display:grid;place-items:center;font:600 26px/1 var(--font-titulos);color:var(--pizarra-300)}
+.it-nodo--titulo{background:var(--pizarra-500);border-color:var(--pizarra-500);flex:1.5 1 0}
+.it-nodo--titulo strong{color:var(--hueso-100)}
+.it-nodo--titulo .codigo{color:var(--mar-100)}
+@media (max-width:860px){.itinerario{flex-direction:column}.it-op{width:auto;height:36px}}
+@media (min-width:860px){.fichas.fichas-2{grid-template-columns:repeat(2,1fr)}}
+.aviso-pre{display:flex;flex-wrap:wrap;align-items:center;gap:var(--espacio-3) var(--espacio-4);margin:0 0 var(--espacio-6);padding:var(--espacio-4) var(--espacio-6);background:var(--mar-050);border:1px solid var(--mar-100);border-left:4px solid var(--mar-500);border-radius:var(--radio-2)}
+.aviso-pre .estado{font:var(--etiqueta);letter-spacing:.06em;text-transform:uppercase;border-radius:var(--radio-1);padding:3px 8px;margin:0}
+.aviso-pre .boton{margin-left:auto;text-decoration:none}
+@media (max-width:520px){.aviso-pre .boton{margin-left:0}}
