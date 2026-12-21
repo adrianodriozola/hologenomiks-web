@@ -637,3 +637,14 @@ html{scroll-padding-top:8rem}
 .aviso-pre .estado{font:var(--etiqueta);letter-spacing:.06em;text-transform:uppercase;border-radius:var(--radio-1);padding:3px 8px;margin:0}
 .aviso-pre .boton{margin-left:auto;text-decoration:none}
 @media (max-width:520px){.aviso-pre .boton{margin-left:0}}
+/* Programa por bloques, en dos columnas (2026-12-21) */
+.programa--bloques{display:grid;gap:var(--espacio-4)}
+@media (min-width:980px){.programa--bloques{grid-template-columns:repeat(2,1fr)}}
+.programa--bloques>li{background:var(--superficie);border:1px solid var(--linea);border-radius:var(--radio-2);padding:var(--espacio-4) var(--espacio-4) var(--espacio-4) calc(var(--espacio-4) + 44px);min-width:0}
+.programa--bloques>li::before{left:var(--espacio-4)}
+.programa h4 .horas{font:400 13px/18px var(--font-datos);color:var(--pizarra-300);white-space:nowrap;margin-left:6px}
+.temas{list-style:none;padding:0;margin:var(--espacio-2) 0 0;color:var(--texto-secundario)}
+.temas li{margin:0 0 var(--espacio-2);padding-left:14px;position:relative}
+.temas li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;background:var(--mar-500)}
+.temas strong{color:var(--pizarra-500)}
+.itinerario{max-width:720px}
