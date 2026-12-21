@@ -1,27 +1,30 @@
-/* Tema de la web desde 2026-12-21 (decisión de Adrian): blanco, azules y grises de las clases de MC01; sin ámbar, ocre ni verde.
-   Una sola tipografía: la del sistema de cada dispositivo (San Francisco en Apple, Segoe UI en Windows, Roboto en Android); no se descarga nada. Se carga después de hologenomics-costa.css y site.css y solo redefine variables y unos pocos detalles. */
+/* Tema de la web (2026-12-21, tercera vuelta con Adrian). Criterio: limpieza tipo Apple.
+   - Mucho blanco y gris muy claro (#F5F5F7); texto casi negro; grises neutros.
+   - Oscuro: el azul pizarra suave de siempre (#213A52), no un azul vivo. Las figuras conservan su pizarra y su verde azulado.
+   - Azul vivo solo en lo que se pulsa (botones y enlaces). Sin ámbar ni ocre.
+   - Una sola familia tipográfica, la del sistema (San Francisco en Apple, Segoe UI en Windows, Roboto en Android): jerarquía por tamaño y peso. */
 :root{
-  --pizarra-900:#001F3F; --pizarra-700:#002A54; --pizarra-500:#003366; --pizarra-300:#4F7396; --pizarra-100:#C5D6E6; --pizarra-050:#E6F0FA;
-  --mar-900:#00406B; --mar-700:#005580; --mar-500:#006699; --mar-300:#6FA8CC; --mar-100:#CFE3F1; --mar-050:#EAF3FA;
-  --hueso-000:#FFFFFF; --hueso-100:#FFFFFF; --hueso-200:#F1F6FB; --hueso-300:#DCE7F1;
-  --ambar-700:#006699; --ambar-500:#8CCBEA; --ambar-300:#B5DDF1; --ambar-100:#E6F0FA;
-  --piedra-700:#4F6272; --piedra-500:#8296A8; --piedra-300:#B5C3D0; --piedra-100:#E3EAF0;
-  --alerta-500:#B22222;
-  --enlace:#006699; --boton:#006699; --boton-texto:#FFFFFF; --acento:#006699;
-  --font-titulos:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --hueso-000:#FFFFFF; --hueso-100:#FFFFFF; --hueso-200:#F5F5F7; --hueso-300:#E8E8ED;
+  --pizarra-100:#D2D2D7; --pizarra-050:#F0F2F5;
+  --ambar-700:#245F56; --ambar-500:#8FC7BD; --ambar-300:#CFE5E0; --ambar-100:#EAF4F1;
+  --piedra-700:#6E6E73; --piedra-500:#86868B; --piedra-300:#C7C7CC; --piedra-100:#E8E8ED;
+  --texto:#1D2733; --texto-secundario:#5F6B78; --linea:#D2D2D7;
+  --enlace:#0066CC; --boton:#0071E3; --boton-texto:#FFFFFF; --acento:#0071E3;
+  --font-titulos:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
   --font-texto:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
   --font-datos:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
-  --display:700 44px/50px var(--font-titulos); --h1:700 34px/40px var(--font-titulos); --h2:700 27px/33px var(--font-titulos); --h3:600 21px/27px var(--font-titulos);
+  --display:600 46px/52px var(--font-titulos); --h1:600 36px/42px var(--font-titulos); --h2:600 28px/34px var(--font-titulos); --h3:600 21px/27px var(--font-titulos);
+  --cuerpo:400 17px/27px var(--font-texto);
 }
-h1,h2,h3,h4{letter-spacing:-.005em}
+body{-webkit-font-smoothing:antialiased}
+h1,h2{letter-spacing:-.018em}
+h3,h4{letter-spacing:-.008em}
+svg text{font-family:var(--font-texto)}
+.boton{border-radius:980px;padding:10px 20px}
 .portada .etiqueta,.cabeza-pagina .etiqueta{color:var(--ambar-500)}
 .mc .codigo,.it-nodo .codigo{font-weight:600;letter-spacing:.02em;color:var(--mar-500)}
-.it-nodo,.uso{border-top-color:var(--mar-500)}
-.estado.abierta{background:var(--mar-500);color:#fff}
+.it-nodo,.uso{border-top-color:var(--pizarra-500)}
 .dto{background:var(--pizarra-050);color:var(--pizarra-500)}
-.programa>li::before{background:var(--mar-500);font-weight:700}
-@media (max-width:640px){:root{--display:700 34px/40px var(--font-titulos); --h1:700 30px/36px var(--font-titulos); --h2:700 24px/30px var(--font-titulos)}}
-:root{--cuerpo:400 16.5px/26px var(--font-texto)}
-body{-webkit-font-smoothing:antialiased}
-svg text{font-family:var(--font-texto)}
+.programa>li::before{font-weight:600}
+@media (max-width:640px){:root{--display:600 34px/40px var(--font-titulos); --h1:600 30px/36px var(--font-titulos); --h2:600 24px/30px var(--font-titulos)}}
 @media (max-width:560px){.programa--bloques .temas,.programa--bloques>li>p{margin-left:-44px;margin-top:var(--espacio-3)}.programa--bloques h4{min-height:32px;display:flex;flex-wrap:wrap;align-items:center}}
