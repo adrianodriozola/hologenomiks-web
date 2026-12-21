@@ -23,3 +23,5 @@ h1,h2,h3,h4{letter-spacing:-.005em}
 @media (max-width:640px){:root{--display:700 34px/40px var(--font-titulos); --h1:700 30px/36px var(--font-titulos); --h2:700 24px/30px var(--font-titulos)}}
 :root{--cuerpo:400 16.5px/26px var(--font-texto)}
 body{-webkit-font-smoothing:antialiased}
+svg text{font-family:var(--font-texto)}
+@media (max-width:560px){.programa--bloques .temas,.programa--bloques>li>p{margin-left:-44px;margin-top:var(--espacio-3)}.programa--bloques h4{min-height:32px;display:flex;flex-wrap:wrap;align-items:center}}
