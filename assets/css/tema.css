@@ -1,15 +1,24 @@
-/* Tema de la web (2026-12-21, tercera vuelta con Adrian). Criterio: limpieza tipo Apple.
-   - Mucho blanco y gris muy claro (#F5F5F7); texto casi negro; grises neutros.
-   - Oscuro: el azul pizarra suave de siempre (#213A52), no un azul vivo. Las figuras conservan su pizarra y su verde azulado.
-   - Azul vivo solo en lo que se pulsa (botones y enlaces). Sin ámbar ni ocre.
-   - Una sola familia tipográfica, la del sistema (San Francisco en Apple, Segoe UI en Windows, Roboto en Android): jerarquía por tamaño y peso. */
+/* Tema de la web (2026-12-21, cuarta vuelta con Adrian).
+   Gama: la de las clases de MC01 (2.ª edición), como familia de colores fríos y vecinos:
+     azul marino (estructura) → azul (acción) → verde azulado (datos, microbioma) → verde (abierto, positivo).
+   Regla: las superficies grandes van en blanco, en gris azulado muy claro o en un marino apagado; el color más
+   intenso se reserva para piezas pequeñas (bordes, iconos, insignias, botones). Ningún color aparece suelto:
+   cada uno se repite en varios elementos y tiene su tono claro para fondos.
+   Tipografía: una sola familia, la del sistema; jerarquía por tamaño y peso. */
 :root{
-  --hueso-000:#FFFFFF; --hueso-100:#FFFFFF; --hueso-200:#F5F5F7; --hueso-300:#E8E8ED;
-  --pizarra-100:#D2D2D7; --pizarra-050:#F0F2F5;
-  --ambar-700:#245F56; --ambar-500:#8FC7BD; --ambar-300:#CFE5E0; --ambar-100:#EAF4F1;
-  --piedra-700:#6E6E73; --piedra-500:#86868B; --piedra-300:#C7C7CC; --piedra-100:#E8E8ED;
-  --texto:#1D2733; --texto-secundario:#5F6B78; --linea:#D2D2D7;
-  --enlace:#0066CC; --boton:#0071E3; --boton-texto:#FFFFFF; --acento:#0071E3;
+  /* marino apagado: fondo oscuro, títulos y figuras */
+  --pizarra-900:#0F2135; --pizarra-700:#172E48; --pizarra-500:#1E3A5A; --pizarra-300:#5B7391; --pizarra-100:#CBD6E2; --pizarra-050:#EDF1F6;
+  /* azul de MC01: enlaces, botones, primer acento */
+  --azul-700:#00547D; --azul-500:#006699; --azul-300:#6AA7C6; --azul-100:#D3E5EF; --azul-050:#EAF3F8;
+  /* verde azulado de la imagen de inicio: datos y segundo acento (son los valores de siempre) */
+  --mar-900:#143A34; --mar-700:#245F56; --mar-500:#2E7D71; --mar-300:#6FAEA3; --mar-100:#CFE5E0; --mar-050:#EAF4F1;
+  /* verde de MC01: estados abiertos y tercer acento */
+  --verde-700:#236B43; --verde-500:#2E8B57; --verde-300:#7FBF9B; --verde-100:#D2E9DC; --verde-050:#EAF5EE;
+  --hueso-000:#FFFFFF; --hueso-100:#FFFFFF; --hueso-200:#F3F6F9; --hueso-300:#E3E9EF;
+  --ambar-700:var(--mar-700); --ambar-500:#8FC7BD; --ambar-300:var(--mar-100); --ambar-100:var(--mar-050);
+  --piedra-700:#5E6C7A; --piedra-500:#8695A3; --piedra-300:#BCC6D0; --piedra-100:#E3E9EF;
+  --texto:#1B2B3C; --texto-secundario:#566679; --linea:#D5DDE5;
+  --enlace:var(--azul-500); --boton:var(--azul-500); --boton-texto:#FFFFFF; --acento:var(--azul-500);
   --font-titulos:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
   --font-texto:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
   --font-datos:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
@@ -20,11 +29,40 @@ body{-webkit-font-smoothing:antialiased}
 h1,h2{letter-spacing:-.018em}
 h3,h4{letter-spacing:-.008em}
 svg text{font-family:var(--font-texto)}
-.boton{border-radius:980px;padding:10px 20px}
+.boton{border-radius:var(--radio-2);padding:10px 18px}
+.boton:hover{background:var(--azul-700)}
+.boton--secundario:hover{background:var(--azul-050)}
 .portada .etiqueta,.cabeza-pagina .etiqueta{color:var(--ambar-500)}
-.mc .codigo,.it-nodo .codigo{font-weight:600;letter-spacing:.02em;color:var(--mar-500)}
-.it-nodo,.uso{border-top-color:var(--pizarra-500)}
-.dto{background:var(--pizarra-050);color:var(--pizarra-500)}
+
+/* Un color de la gama por pieza, siempre en el mismo orden: azul, verde azulado, verde */
+.acceso:nth-child(1),.uso:nth-child(1){border-top-color:var(--azul-500)}
+.acceso:nth-child(2),.uso:nth-child(2){border-top-color:var(--mar-500)}
+.acceso:nth-child(3),.uso:nth-child(3){border-top-color:var(--verde-500)}
+.acceso:nth-child(1) .icono,.uso:nth-child(1) .icono{color:var(--azul-500)}
+.acceso:nth-child(2) .icono,.uso:nth-child(2) .icono{color:var(--mar-500)}
+.acceso:nth-child(3) .icono,.uso:nth-child(3) .icono{color:var(--verde-500)}
+.uso{border-top-width:3px}
+.modal li:nth-child(1) .icono{color:var(--azul-500)}
+.modal li:nth-child(2) .icono{color:var(--mar-500)}
+.modal li:nth-child(3) .icono{color:var(--verde-500)}
+.modal li:nth-child(4) .icono{color:var(--pizarra-500)}
+
+/* Formación: MC01 en azul, MC02 en verde azulado, unidas por una flecha */
+.fichas.fichas-2{gap:0}
+.fichas.fichas-2 .mc{border-top:3px solid var(--azul-500)}
+.fichas.fichas-2 .mc~.mc{border-top-color:var(--mar-500)}
+.mc .codigo{font-weight:600;letter-spacing:.02em;color:var(--azul-500)}
+.fichas.fichas-2 .mc~.mc .codigo{color:var(--mar-700)}
+.mc-flecha{display:grid;place-items:center;color:var(--pizarra-300);height:44px}
+.mc-flecha svg{width:34px;height:17px;transform:rotate(90deg)}
+@media (min-width:860px){.fichas.fichas-2{grid-template-columns:1fr 64px 1fr}.mc-flecha{height:auto}.mc-flecha svg{transform:none}}
+#mc01 .programa>li::before{background:var(--azul-500)}
+#mc02 .programa>li::before{background:var(--mar-500)}
 .programa>li::before{font-weight:600}
+#mc01 .temas li::before{background:var(--azul-300)}
+.estado.abierta{background:var(--verde-500);color:#fff}
+.estado.preventa{background:var(--verde-100);color:var(--verde-700)}
+.aviso-pre{background:var(--verde-050);border-color:var(--verde-100);border-left-color:var(--verde-500)}
+.dto{background:var(--azul-050);color:var(--azul-700)}
 @media (max-width:640px){:root{--display:600 34px/40px var(--font-titulos); --h1:600 30px/36px var(--font-titulos); --h2:600 24px/30px var(--font-titulos)}}
 @media (max-width:560px){.programa--bloques .temas,.programa--bloques>li>p{margin-left:-44px;margin-top:var(--espacio-3)}.programa--bloques h4{min-height:32px;display:flex;flex-wrap:wrap;align-items:center}}
