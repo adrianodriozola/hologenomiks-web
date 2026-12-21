@@ -108,3 +108,8 @@ svg text{font-family:var(--font-texto)}
 .hitos{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media (min-width:1180px){.hitos{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .hitos dt{white-space:nowrap}
+/* separador fino en lugar del punto volado */
+.sep{display:inline-block;width:1px;height:.85em;margin:0 .6em;background:currentColor;opacity:.35;vertical-align:-.06em}
+.sobre-mc{display:flex;flex-wrap:wrap;align-items:center;gap:var(--espacio-3);margin:0 0 var(--espacio-2)}
+.sobre-mc .etiqueta{margin:0}
+.sobre-mc .estado{font:var(--etiqueta);letter-spacing:.06em;text-transform:uppercase;border-radius:var(--radio-1);padding:3px 8px;margin:0}
