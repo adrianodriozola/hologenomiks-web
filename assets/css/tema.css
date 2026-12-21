@@ -48,14 +48,15 @@ svg text{font-family:var(--font-texto)}
 .modal li:nth-child(4) .icono{color:var(--pizarra-500)}
 
 /* Formación: MC01 en azul, MC02 en verde azulado, unidas por una flecha */
-.fichas.fichas-2{gap:0}
+.fichas.fichas-2{gap:0;grid-template-columns:minmax(0,1fr)}
 .fichas.fichas-2 .mc{border-top:3px solid var(--azul-500)}
 .fichas.fichas-2 .mc~.mc{border-top-color:var(--mar-500)}
 .mc .codigo{font-weight:600;letter-spacing:.02em;color:var(--azul-500)}
 .fichas.fichas-2 .mc~.mc .codigo{color:var(--mar-700)}
 .mc-flecha{display:grid;place-items:center;color:var(--pizarra-300);height:44px}
 .mc-flecha svg{width:34px;height:17px;transform:rotate(90deg)}
-@media (min-width:860px){.fichas.fichas-2{grid-template-columns:1fr 64px 1fr}.mc-flecha{height:auto}.mc-flecha svg{transform:none}}
+@media (min-width:760px){.fichas.fichas-2{grid-template-columns:minmax(0,1fr) 48px minmax(0,1fr)}.mc-flecha{height:auto}.mc-flecha svg{transform:none}}
+@media (min-width:1000px){.fichas.fichas-2{grid-template-columns:minmax(0,1fr) 64px minmax(0,1fr)}}
 #mc01 .programa>li::before{background:var(--azul-500)}
 #mc02 .programa>li::before{background:var(--mar-500)}
 .programa>li::before{font-weight:600}
@@ -107,6 +108,3 @@ svg text{font-family:var(--font-texto)}
 .hitos{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media (min-width:1180px){.hitos{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .hitos dt{white-space:nowrap}
-.hitos div:nth-child(1) dt{color:var(--azul-500)}
-.hitos div:nth-child(2) dt{color:var(--mar-500)}
-.hitos div:nth-child(3) dt{color:var(--verde-500)}
