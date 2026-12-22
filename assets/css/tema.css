@@ -113,3 +113,17 @@ svg text{font-family:var(--font-texto)}
 .sobre-mc{display:flex;flex-wrap:wrap;align-items:center;gap:var(--espacio-3);margin:0 0 var(--espacio-2)}
 .sobre-mc .etiqueta{margin:0}
 .sobre-mc .estado{font:var(--etiqueta);letter-spacing:.06em;text-transform:uppercase;border-radius:var(--radio-1);padding:3px 8px;margin:0}
+/* opiniones de participantes (MC01): mismas tarjetas que el resto de la página */
+.opiniones-bloque{margin-top:var(--espacio-8);padding-top:var(--espacio-6);border-top:1px solid var(--linea)}
+.opiniones-bloque>h3{margin:0 0 var(--espacio-1)}
+.opiniones-bloque>p{margin:0 0 var(--espacio-4)}
+.opiniones{display:grid;gap:var(--espacio-4)}
+.opinion{margin:0;display:flex;flex-direction:column;gap:var(--espacio-3);background:var(--superficie);border:1px solid var(--linea);border-left:3px solid var(--azul-500);border-radius:var(--radio-2);padding:var(--espacio-4) var(--espacio-6);min-width:0}
+.opinion blockquote{margin:0;padding:0;border:0}
+.opinion blockquote p{margin:0}
+.opinion figcaption{margin-top:auto;font:var(--pequeno);color:var(--texto-secundario)}
+.opinion figcaption strong{display:block;color:var(--pizarra-500)}
+.opiniones-mas{margin-top:var(--espacio-4)}
+.opiniones-mas>summary{cursor:pointer;display:inline-block;padding:var(--espacio-2) 0;font-weight:600;color:var(--enlace)}
+.opiniones-mas[open]>summary{margin-bottom:var(--espacio-2)}
+@media (min-width:760px){.opiniones{grid-template-columns:repeat(2,minmax(0,1fr))}.opiniones-mas .opinion:last-child:nth-child(odd){grid-column:1/-1}}
