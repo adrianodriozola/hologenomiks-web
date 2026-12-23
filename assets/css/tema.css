@@ -113,11 +113,10 @@ svg text{font-family:var(--font-texto)}
 .sobre-mc{display:flex;flex-wrap:wrap;align-items:center;gap:var(--espacio-3);margin:0 0 var(--espacio-2)}
 .sobre-mc .etiqueta{margin:0}
 .sobre-mc .estado{font:var(--etiqueta);letter-spacing:.06em;text-transform:uppercase;border-radius:var(--radio-1);padding:3px 8px;margin:0}
-/* opiniones de participantes (MC01): una destacada y seis en cuadrícula regular; la completa se abre en un panel */
+/* opiniones de participantes (MC01): una fija y las demás en una tira lateral; la completa se abre en un panel */
 .opiniones-bloque{margin-top:var(--espacio-12);padding-top:var(--espacio-8);border-top:1px solid var(--linea)}
 .opiniones-bloque>h3{margin:0 0 var(--espacio-1)}
 .opiniones-bloque>.pequeno{margin:0 0 var(--espacio-6)}
-.opiniones{display:grid;gap:var(--espacio-4)}
 .opinion{margin:0;display:flex;flex-direction:column;background:var(--superficie);border:1px solid var(--linea);border-radius:var(--radio-2);padding:var(--espacio-6);min-width:0}
 .opinion blockquote,.opinion-panel blockquote{margin:0;padding:0;border:0}
 .opinion blockquote p{margin:0;color:var(--pizarra-500)}
@@ -130,6 +129,19 @@ svg text{font-family:var(--font-texto)}
 .opinion-panel::backdrop{background:rgba(15,33,53,.45)}
 .opinion-panel blockquote p{margin:0 0 var(--espacio-4)}
 .opinion-firma{margin:0 0 var(--espacio-4);padding-bottom:var(--espacio-4);border-bottom:1px solid var(--linea);font:var(--pequeno);color:var(--texto-secundario)}
-@media (min-width:700px){.opiniones{grid-template-columns:repeat(2,minmax(0,1fr))}.opinion--destacada{grid-column:1/-1;padding:var(--espacio-8)}.opinion--destacada blockquote p{font:400 21px/32px var(--font-texto);max-width:46em}}
-@media (min-width:1000px){.opiniones{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.opiniones-tira{--hueco:var(--espacio-4);display:flex;gap:var(--hueco);margin-top:var(--espacio-4);padding-bottom:var(--espacio-2);overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory}
+.opiniones-tira>.opinion{flex:0 0 88%;scroll-snap-align:start}
+.opiniones-tira.con-flechas{scrollbar-width:none;padding-bottom:0}
+.opiniones-tira.con-flechas::-webkit-scrollbar{display:none}
+.opiniones-nav{display:flex;align-items:center;justify-content:flex-end;gap:var(--espacio-2);margin-top:var(--espacio-4)}
+.opiniones-nav[hidden],.opinion-pasar[hidden]{display:none}
+.opiniones-cuenta,.opinion-pasar{font:var(--pequeno);color:var(--texto-secundario);font-variant-numeric:tabular-nums}
+.opiniones-cuenta{margin-right:var(--espacio-2)}
+.opinion-flecha{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;border:1px solid var(--linea);border-radius:50%;background:var(--superficie);color:var(--enlace);cursor:pointer}
+.opinion-flecha:hover:not(:disabled){background:var(--azul-050);border-color:var(--azul-300)}
+.opinion-flecha:disabled{opacity:.35;cursor:default}
+.opinion-pie{display:flex;align-items:center;justify-content:space-between;gap:var(--espacio-4)}
+.opinion-pasar{display:inline-flex;align-items:center;gap:var(--espacio-3)}
+@media (min-width:700px){.opiniones-tira>.opinion{flex-basis:calc((100% - var(--hueco)*2)/2.15)}.opinion--destacada{padding:var(--espacio-8)}.opinion--destacada blockquote p{font:400 21px/32px var(--font-texto);max-width:46em}}
+@media (min-width:1000px){.opiniones-tira>.opinion{flex-basis:calc((100% - var(--hueco)*3)/3.15)}}
 @media (max-width:520px){.opinion-panel{padding:var(--espacio-6)}}

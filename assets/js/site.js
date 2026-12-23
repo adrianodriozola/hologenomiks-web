@@ -61,3 +61,36 @@
   t.setAttribute("x",(x0+17*w+w/2+6).toFixed(1)); t.setAttribute("y",y0-5); t.setAttribute("font-size","7.5"); t.setAttribute("fill","var(--texto)"); t.setAttribute("font-family","'JetBrains Mono', monospace");
   t.textContent="ACTN3"; g.appendChild(t);
 })();
+
+/* Opiniones de participantes (formación): flechas de la tira y paso de una opinión completa a otra. Sin esto, la tira se desliza igual. */
+(function () {
+  var tira = document.querySelector(".opiniones-tira"); if (!tira) return;
+  var nav = document.querySelector(".opiniones-nav"), cuenta = nav.querySelector(".opiniones-cuenta");
+  var ant = nav.querySelector('[data-mover="-1"]'), sig = nav.querySelector('[data-mover="1"]'), t = tira.children;
+  var suave = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
+  function paso() { return t.length > 1 ? t[1].offsetLeft - t[0].offsetLeft : tira.clientWidth; }
+  function caben() { return Math.max(1, Math.floor((tira.clientWidth + 20) / paso())); }
+  function estado() {
+    var tope = tira.scrollWidth - tira.clientWidth, x = tira.scrollLeft, fin = x >= tope - 4, n = caben();
+    nav.hidden = tope < 5; tira.classList.toggle("con-flechas", tope >= 5);
+    var ultima = fin ? t.length : Math.min(t.length, Math.round(x / paso()) + n), primera = Math.max(1, ultima - n + 1);
+    cuenta.textContent = (primera === ultima ? primera : primera + "\u2013" + ultima) + " / " + t.length;
+    ant.disabled = x < 5; sig.disabled = fin;
+  }
+  nav.addEventListener("click", function (e) {
+    var b = e.target.closest("[data-mover]"); if (b) tira.scrollBy({ left: b.getAttribute("data-mover") * paso() * caben(), behavior: suave });
+  });
+  tira.addEventListener("scroll", estado, { passive: true }); window.addEventListener("resize", estado); estado();
+  var paneles = [].slice.call(document.querySelectorAll(".opinion-panel")); if (!paneles[0] || !paneles[0].showPopover) return;
+  paneles.forEach(function (p, i) {
+    p.querySelector(".opinion-pasar").hidden = false;
+    p.querySelectorAll("[data-pasar]").forEach(function (b) {
+      var d = +b.getAttribute("data-pasar"), otro = paneles[i + d];
+      if (!otro) { b.disabled = true; return; }
+      b.addEventListener("click", function () {
+        p.hidePopover(); otro.showPopover(); otro.scrollTop = 0;
+        var f = otro.querySelector('[data-pasar="' + d + '"]'); (f.disabled ? otro.querySelector(".boton") : f).focus();
+      });
+    });
+  });
+})();
